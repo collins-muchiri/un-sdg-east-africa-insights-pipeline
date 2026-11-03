@@ -1,4 +1,4 @@
-# AGENTS.md - Repo Guidance for Contributors
+# AGENTS.md: Repo Guidance for Contributors
 
 This file provides guidance for AI agents or automated tools contributing to the repository.
 

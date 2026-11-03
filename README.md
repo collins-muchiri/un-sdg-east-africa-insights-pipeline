@@ -1,6 +1,6 @@
 # UN SDG East Africa Insights Pipeline
 
-*Modular, governance-first open-source SDG monitoring analytics pipeline for East Africa — ingestion to insight; Python.*
+*Modular, governance-first open-source SDG monitoring analytics pipeline for East Africa: ingestion to insight; Python.*
 
 ![category](https://img.shields.io/badge/category-monitoring-evaluation-8B5CF6?style=flat-square) ![language](https://img.shields.io/badge/language-Python-2563EB?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-16A34A?style=flat-square) ![maintenance](https://img.shields.io/badge/maintenance-active-16A34A?style=flat-square) ![repo](https://img.shields.io/badge/repo-un--sdg--east--africa--insights--pipeline-111827?style=flat-square)
 
@@ -45,26 +45,26 @@ A modular, governance-first, open-source SDG monitoring analytics pipeline for E
    ```
 
 4. **Review Outputs**
-   - `sdg_ea_pipeline/data/raw/archive/` - Immutable raw copies
-   - `sdg_ea_pipeline/data/interim/` - Ingested interim CSVs
-   - `sdg_ea_pipeline/data/provenance/` - Provenance logs
-   - `sdg_ea_pipeline/data/processed/cleaned.csv` - Cleaned data
-   - `sdg_ea_pipeline/data/processed/fe/features.csv` - Engineered features
-   - `sdg_ea_pipeline/models/` - Serialized models
-   - `sdg_ea_pipeline/data/processed/fe/model_reports/` - Model reports
-   - `sdg_ea_pipeline/outputs/insights/` - Text and CSV insights
-   - `sdg_ea_pipeline/outputs/visuals/` - BI-ready exports
-   - `sdg_ea_pipeline/docs/` - Architecture and deployment docs
+   - `sdg_ea_pipeline/data/raw/archive/`: Immutable raw copies
+   - `sdg_ea_pipeline/data/interim/`: Ingested interim CSVs
+   - `sdg_ea_pipeline/data/provenance/`: Provenance logs
+   - `sdg_ea_pipeline/data/processed/cleaned.csv`: Cleaned data
+   - `sdg_ea_pipeline/data/processed/fe/features.csv`: Engineered features
+   - `sdg_ea_pipeline/models/`: Serialized models
+   - `sdg_ea_pipeline/data/processed/fe/model_reports/`: Model reports
+   - `sdg_ea_pipeline/outputs/insights/`: Text and CSV insights
+   - `sdg_ea_pipeline/outputs/visuals/`: BI-ready exports
+   - `sdg_ea_pipeline/docs/`: Architecture and deployment docs
 
 ## Folder Structure
-- `sdg_ea_pipeline/data/` - Raw, interim, provenance, and metadata storage
-- `sdg_ea_pipeline/logic/` - Core processing (ingestion, cleaning, FE, models, validation)
-- `sdg_ea_pipeline/models/` - Model artifacts and reports
-- `sdg_ea_pipeline/outputs/` - Policy-ready insights and visualizations
-- `sdg_ea_pipeline/config/` - Governance and configuration
-- `sdg_ea_pipeline/docs/` - Documentation and architecture
-- `sdg_ea_pipeline/tests/` - Unit tests and validation scripts
-- `sdg_ea_pipeline/run_pipeline.py` - End-to-end orchestrator
+- `sdg_ea_pipeline/data/`: Raw, interim, provenance, and metadata storage
+- `sdg_ea_pipeline/logic/`: Core processing (ingestion, cleaning, FE, models, validation)
+- `sdg_ea_pipeline/models/`: Model artifacts and reports
+- `sdg_ea_pipeline/outputs/`: Policy-ready insights and visualizations
+- `sdg_ea_pipeline/config/`: Governance and configuration
+- `sdg_ea_pipeline/docs/`: Documentation and architecture
+- `sdg_ea_pipeline/tests/`: Unit tests and validation scripts
+- `sdg_ea_pipeline/run_pipeline.py`: End-to-end orchestrator
 
 ## Policy Relevance
 This pipeline supports SDG monitoring by providing:

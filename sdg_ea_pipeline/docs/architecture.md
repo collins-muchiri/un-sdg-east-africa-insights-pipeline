@@ -1,4 +1,4 @@
-SDG East Africa Analytics Pipeline — Architecture (ASCII)
+SDG East Africa Analytics Pipeline: Architecture (ASCII)
 
 Inputs
 - SDG-related datasets from multiple sources (governed by config)
