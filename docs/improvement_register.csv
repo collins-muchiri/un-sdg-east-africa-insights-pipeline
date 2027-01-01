@@ -1,0 +1,4 @@
+id,indicator,baseline_date,baseline,proposed_target,next_action,status,commit_sha,retest_date,observed_retest,delta,reviewer,evidence_link
+"SDG-01","Gap labelled YoY","2027-01-01","10% reported over 2 years","Missing/flagged unless annualised explicitly","Check year adjacency","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"SDG-02","Zero baseline nonfinite","2027-01-01","True","None in published output","Flag undefined denominator","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"SDG-03","Metadata/provenance completeness","2027-01-01","Not measured","100% published series have source and version","Audit snapshot manifest","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
